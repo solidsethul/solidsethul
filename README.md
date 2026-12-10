@@ -10,10 +10,3 @@
   <img src="./assets/ds-ai-animation.svg" alt="Data Science AI pipeline: Data to Train to Predict" width="900" />
 </div>
 
----
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:2563EB&height=100&section=footer)
-
-</div>
