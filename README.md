@@ -7,6 +7,6 @@
 </div>
 
 <div align="center">
-  <img src="./assets/ds-ai-animation.svg?v=synced-dots" alt="Data Science AI pipeline: Data to Train to Predict" width="900" />
+  <img src="/solidsethul/solidsethul/raw/6b7f08c57f5557fb73dfe0f524cef4e62b13869e/assets/ds-ai-animation.svg" alt="Data Science AI pipeline: Data to Train to Predict" width="900" />
 </div>
 
