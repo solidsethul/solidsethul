@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](https://capsule-render.vercel.app/api?type=waving&color=50E5CB&height=200&text=Sethul%20Lovidu&fontSize=42&fontColor=FFFFFF&animation=fadeIn)
+![Header](https://capsule-render.vercel.app/api?type=waving&color=7CB5B4&height=200&text=Sethul%20Lovidu&fontSize=42&fontColor=FFFFFF&animation=fadeIn)
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Data+Science+Student;Exploring+Cloud+Engineering;Building+Software+Projects)](https://git.io/typing-svg)
 
