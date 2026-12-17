@@ -7,6 +7,6 @@
 </div>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/solidsethul/solidsethul/b16846e7ef295e2e34faef97fa3fe9d80d5b55de/assets/ds-ai-animation.svg" alt="Data Science AI pipeline: Data to Train to Predict" width="900" />
+  <img src="https://raw.githubusercontent.com/solidsethul/solidsethul/15c55049bf4fc12888c121a187b20973fbe5e830/assets/ds-ai-animation.svg" alt="Data Science AI pipeline: Data to Train to Predict" width="900" />
 </div>
 
